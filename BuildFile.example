@@ -1,0 +1,28 @@
+// Comment
+# comment too
+/*
+ * comment 3ee 
+*/
+
+cc = "gcc"
+
+def Build(filename = str()):
+    (hiddenname).exec() = layer.hidden_layer(
+        get.exitcode(
+            {cc} {filename} -o {filename}
+        ):
+    ):
+
+    layer.display_layer(
+    if exitcode == 0:
+        print("comailation complete")
+    else:
+        print.err("->".color(red || 0xffffff) || rgb(0 - 255, 0 - 255, 0-255), "Unexpected error occoured::Error > PrintErrList?", "(", "y".color(green), ",", "n".color(red), "Show in terminal".color(yellow), ")?")
+        input.static("->".color(green)) -> var.outDump //static for constantly changing elements in terminal without changing line like a tui and -> just gives the value to var.(any name) else C++ functioning
+        if outDump == y:
+            file.create() || file.touch(print(hiddenname.Dump)) > Output
+        elif outDump == n:
+            return 1
+        else:
+            print(hiddenname.Dump)
+    )

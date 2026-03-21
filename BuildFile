@@ -1,0 +1,15 @@
+// test buildfile
+cc = "echo"
+
+def Hello(name = str()):
+    layer.hidden_layer(
+        get.exitcode(
+            {cc} hello {name}
+        )
+    )
+    layer.display_layer(
+    if exitcode == 0:
+        print("Done")
+    else:
+        print.err("Failed")
+    )
